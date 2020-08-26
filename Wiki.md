@@ -1,4 +1,4 @@
-Welcome to the BookStoreASP wiki!
+# Welcome to the BookStoreASP wiki!
 BookStore je online prodavnica koja omogucuje korisnicima da kupuju knjige preko interneta.
 Neautorizovani korisnik ima pravo samo na registraciju.
 Autorizovani korisnici mogu da vide sve dostupne knjige i sve podatke o njima. Mogu ih filtrirati i dodavati u porudzbinu, pri tome birajuci zeljeni broj knjiga, u slucaju da na stanju nema dovoljno proizvoda, dodavanje nece biti moguce. U koliko je proizvod uspesno dodat u porudzbinu, sa stanja se skida broj odabranih proizvoda. Korisnik moze da izbaci proizvod iz porudzbine i u tom slucaju se proizvod vraca na stanje.
